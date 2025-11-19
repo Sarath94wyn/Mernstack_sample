@@ -1,0 +1,57 @@
+const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+recognition.onresult = (event)=>{
+const transcript= event.results[0][0].transcript;
+console.log("you said: " + transcript);
+};
+recognition.start();
+
+const utterance = new SpeechSynthesisUtterance("Hello, welcome to WebSpeech API!');
+speechSynthesis.speak(utterance);
+
+
+
+
+What is Web Speech API:
+The Web Speech API allows a website to talk and listen.
+
+It gives your web page the ability to:
+Recognize voice (Speech Recognition)
+Speak out loud (Speech Synthesis
+
+
+eg: It helps browsers convert speech to text and text to speech
+
+
+Why It’s Useful:
+Helps people who can’t type easily.
+Makes websites more interactive and fun.
+
+Commonly used in:
+Voice assistants
+Chatbots
+Learning apps (read text aloud)
+Accessibility tools for visually impaired users
+
+
+
+How It Works (Conceptually):
+The browser listens to your voice 
+Converts sound into text
+The website can use that text — like showing it in a text box.
+
+OR
+
+You write some text
+The browser “speaks” it out loud
+
+
+Browser Support:
+Works best in Google Chrome and Microsoft Edge.
+Safari and Firefox support only the speech synthesis part (not voice recognition fully).
+
+
+Example Use Cases (Just for Imagination):
+“Speak to Search” button on a website.
+Online reading tools that read your article aloud.
+Games that respond when you say something.
+Chatbots that listen and reply with voice.

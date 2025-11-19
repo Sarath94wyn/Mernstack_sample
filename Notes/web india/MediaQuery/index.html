@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    body {
+      height: 100vh;
+      background-color: rgb(198, 241, 255);
+    }
+
+    /* 
+    @media (max-width: 600px) {
+      body {
+        background-color: orange;
+      }
+
+      h1 {
+        color: brown;
+      }
+    }
+
+    @media (min-width:600px) and (max-width:900px) {
+      body {
+        background-color: green;
+      }
+
+      h1 {
+        color: yellow;
+      }
+    } */
+    /* #################################################################### */
+    #box {
+      background-color: lightblue;
+      height: 100vh;
+      display: flex;
+      gap: 15px;
+      padding: 20px;
+
+    }
+
+    #box div {
+      width: 500px;
+      height: 300px;
+      background-color: rgb(17, 115, 17);
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      text-align: center;
+      padding-top: 20px;
+    }
+
+    @media (max-width:900px) {
+      #box {
+        width: 100%;
+        flex-direction: column;
+        background-color: rgb(216, 184, 0);
+        align-items: center;
+      }
+
+      #box div {
+        width: 300px;
+      }
+    }
+
+    @media (max-width:600px) {
+      #box {
+        width: 100%;
+        flex-direction: column;
+        background-color: rgb(121, 103, 0);
+        align-items: center;
+
+      }
+    }
+
+    /* #################################################################### */
+
+    /* #gallery{
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(3,1fr);
+}
+img{
+  width: 200px;
+}
+@media (max-width:900px) {
+  #gallery{
+  grid-template-columns: repeat(2,1fr);
+  }
+}
+@media (max-width:600px) {
+  #gallery{
+    grid-template-columns: repeat(1,1fr);
+    just
+  }
+  
+} */
+  </style>
+</head>
+
+<body>
+  <h1>Re-size the windows to less than 600px - See the changes</h1>
+  <div id="box">
+    <div id="box1">Box1</div>
+    <div id="box2">Box2</div>
+    <div id="box3">box3</div>
+  </div>
+
+  <!-- <div id="gallery">
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+
+<img src="https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg" alt="">
+</div> -->
+
+</body>
+
+</html>

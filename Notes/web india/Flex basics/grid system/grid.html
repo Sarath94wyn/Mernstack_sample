@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    #container {
+      background-color: lightcyan;
+      display: grid;
+      /* grid-template-columns: auto auto auto auto; */
+
+     /* grid-template-rows: auto auto ; */
+        grid-template-columns: auto auto auto auto ;
+      grid-template-rows: auto auto auto auto;
+      padding: 20px;
+      row-gap: 5px;
+      column-gap: 10px;
+    }
+
+    .items{
+      background-color: lightgrey;
+      padding: 20px;
+    }
+    #item1{
+      grid-column: 1/span 2;
+       grid-row: 1/ span 2;
+    }
+    #item2{
+      grid-column-start: 3;
+      grid-column-end: 5;
+    }
+    
+  </style>
+</head>
+
+<body>
+  <div id="container">
+    <div id="item1" class="items"> box1</div>
+    <div id="item2" class="items"> box2</div>
+    <div id="item3" class="items">box3</div>
+    <div id="item4" class="items">box4</div>
+    <div id="item5" class="items">box5</div>
+    <div id="item6" class="items">box6</div>
+    <div id="item7" class="items"> box7</div>
+    <div id="item8" class="items"> box8</div>
+    <div id="item9" class="items">box9</div>
+    <div id="item10" class="items">box10</div>
+  </div>
+</body>
+
+</html>
